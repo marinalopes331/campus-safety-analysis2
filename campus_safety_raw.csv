@@ -1,0 +1,21 @@
+student_id,feels_safe_night,avoids_walking_alone,carries_safety_tool,notes
+001,Somewhat safe,Yes,Yes,"Walks with friend sometimes"
+002,Very safe,No,No,
+003,neutral,Yes,No,"Depends on lighting"
+004,Somewhat unsafe,Yes,Yes,
+005,Very unsafe,Yes,Yes,"Had bad experience"
+006,Somewhat safe,No,No,
+007,Somewhat safe,Yes,No,
+008,Very safe,No,No,
+009,Neutral,Yes,Yes,
+010,somewhat safe,Yes,No,
+011,Very Safe,No,No,
+012,Somewhat unsafe,Yes,Yes,
+013,,Yes,No,"Missing safety perception"
+014,Very unsafe,Yes,Yes,
+015,Somewhat safe,No,No,
+016,Neutral ,Yes,No,
+017,Very safe,No,No,
+018,Somewhat safe,Yes,Yes,
+019,Somewhat unsafe,Yes,No,
+020,Very unsafe,Yes,Yes
